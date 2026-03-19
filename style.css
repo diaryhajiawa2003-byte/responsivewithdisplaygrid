@@ -1,0 +1,136 @@
+/* بنەڕەتی */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: sans-serif;
+  line-height: 1.6;
+  background: #f8f8f8;
+  color: #333333;
+}
+
+header {
+  background-color: #f55207;
+  color: white;
+  padding: 1rem;
+  position: sticky;
+  top: 0;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar .logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.navbar .menu-toggle {
+  background: none;
+  color: white;
+  border: none;
+  font-size: 1.8rem;
+  cursor: pointer;
+  display: none;
+}
+
+.navbar .nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+  text-align: center;
+  
+}
+
+.navbar .nav-links :hover {
+  background-color: #f55207;
+  color: black;
+  font-size: 23px;
+  font-weight: bold;
+  height: 38.4;
+  
+}
+.navbar .nav-links li a {
+  color: white;
+  text-decoration: none;
+  font-size: 1.4rem;
+  font-family: Arial, Helvetica, sans-serif;
+  
+}
+
+main {
+  display: grid;
+  grid-template-columns: 3fr 1fr;
+  gap: 2rem;
+  padding: 2rem;
+}
+
+section.content {
+  background: white;
+  padding: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+aside.sidebar {
+  background: white;
+  padding: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+footer {
+  background-color: #f55207;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 2rem;
+}
+.paragraph{
+  background-color: white;
+  padding: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+.di{
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  padding: 10px;
+  line-height: 1.6;
+}
+/* Responsive */
+@media (max-width: 768px) {
+  .navbar .nav-links {
+    display: none;
+    flex-direction: column;
+    background: #444;
+    position: absolute;
+    top: 70px;
+    right: 0;
+    width: 200px;
+    padding: 1rem;
+  }
+    .navbar .nav-links.show {
+        display: block;
+    }
+
+    
+  .navbar .menu-toggle {
+    display: block;
+  }
+
+  main {
+    grid-template-columns: 1fr;
+  }
+
+  aside.sidebar {
+    margin-top: 1rem;
+  }
+}
